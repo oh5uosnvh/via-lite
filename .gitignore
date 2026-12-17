@@ -1,0 +1,14 @@
+# build artifacts
+via-lite
+via-lite-stripped
+via-lite-cf
+via-lite.cf.c
+*.o
+*.deb
+target/
+
+# runtime / local files
+*.png
+*.log
+bench-*.json
+bench-results.json
